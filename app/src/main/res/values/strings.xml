@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shade_desc">Menutup panel notifikasi bawaan HP dan menggantinya dengan Control Center iOS milik Noble Launcher. Layanan ini hanya memantau jendela SystemUI dan tidak membaca isi layar.</string>
+</resources>
